@@ -10,6 +10,5 @@
   * Target Platforms
 * Kotlin Multiplatform
   * Platform-Specific Declarations - expected/actual mechanism 
-  * Why not interfaces? 
   * Common module.
   * Multiplatform Architecture.
