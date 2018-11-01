@@ -5,7 +5,7 @@
   * KotlinJS Interop.
     * [ts2kt](https://github.com/Kotlin/ts2kt)
     * [Dynamic Type](https://kotlinlang.org/docs/reference/dynamic-type.html)
- * Testing.
+  * Testing.
 
 * Kotlin Native
   * Why Kotlin/Native?
