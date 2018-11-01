@@ -1,30 +1,26 @@
 ## Introduction.
 
-### Kotlin targets
+* Kotlin targets
 
-#### KotlinJS
+* KotlinJS
 
-#### Client-side JS
+  * Client-side JS
 
-#### Server-side JS 
+  * Server-side JS 
 
-#### [ts2kt](https://github.com/Kotlin/ts2kt)
+  * [ts2kt](https://github.com/Kotlin/ts2kt)
 
-#### [Dynamic Type](https://kotlinlang.org/docs/reference/dynamic-type.html)
+  * [Dynamic Type](https://kotlinlang.org/docs/reference/dynamic-type.html)
 
-#### KotlinJS Interop.
+  * KotlinJS Interop.
 
-#### Kotlin Native
-##### Why Kotlin/Native?
-###### Target Platforms
-Kotlin/Native supports the following platforms:
+* Kotlin Native
+  * Why Kotlin/Native?
+  * Target Platforms
 
-## Kotlin Multiplatform
+* Kotlin Multiplatform
 
-#### Platform-Specific Declarations - expected/actual mechanism 
-
-##### Why not interfaces? 
-
-##### Common module.
-
-### Multiplatform Architecture.
+  * Platform-Specific Declarations - expected/actual mechanism 
+  * Why not interfaces? 
+  * Common module.
+  * Multiplatform Architecture.
