@@ -1,5 +1,5 @@
 * Kotlin targets
-* KotlinJS
+* [KotlinJS]
   * Client-side JS
   * Server-side JS 
   * [ts2kt](https://github.com/Kotlin/ts2kt)
