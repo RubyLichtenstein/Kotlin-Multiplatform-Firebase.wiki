@@ -23,3 +23,18 @@ Overall, multiplatform is not about compiling all code for all platforms. This m
 - Can only depend on other Kotlin common module or libraris. 
 
 ### Multiplatform Architecture.
+
+### Clients Architecture.
+
+- Data Models.
+- Repositores.
+- Presenters.
+- Views.
+
+### Server Architecture.
+
+- Data Models.
+- Repositores.
+- Apis.
+
+ 
