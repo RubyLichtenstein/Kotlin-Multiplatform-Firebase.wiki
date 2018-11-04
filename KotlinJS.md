@@ -22,3 +22,13 @@ you can convert TypeScript definitions from the Definitely Typed type definiti
 - Being a statically typed language, Kotlin still has to interoperate with untyped or loosely typed environments, such as the JavaScript ecosystem. To facilitate these use cases, the `dynamic` type is available in the language.
 
 #### KotlinJS Interop.
+
+#### Calling JavaScript from Kotlin.
+- Inline JavaScript.
+- `external` modifier.     
+- [Dynamic Type](https://kotlinlang.org/docs/reference/dynamic-type.html)
+- [ts2kt](https://github.com/Kotlin/ts2kt)
+
+#### Calling Kotlin from JavaScript.
+- Representing Kotlin types in JavaScript.
+- @JsName annotation.
