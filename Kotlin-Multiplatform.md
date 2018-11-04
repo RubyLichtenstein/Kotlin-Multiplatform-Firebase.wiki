@@ -16,11 +16,27 @@ enum class LogLevel {
     DEBUG, WARN, ERROR
 }
 
-internal expect fun writeLogMessage(message: String, logLevel: LogLevel)
+expect fun writeLogMessage(message: String, logLevel: LogLevel)
 
 fun logDebug(message: String) = writeLogMessage(message, LogLevel.DEBUG)
 fun logWarn(message: String) = writeLogMessage(message, LogLevel.WARN)
 fun logError(message: String) = writeLogMessage(message, LogLevel.ERROR)
+```
+On the JVM
+```kotlin 
+actual fun writeLogMessage(message: String, logLevel: LogLevel) {
+    println("[$logLevel]: $message")
+}
+```
+In the JavaScript world
+```kotlin
+actual fun writeLogMessage(message: String, logLevel: LogLevel) {
+    when (logLevel) {
+        LogLevel.DEBUG -> console.log(message)
+        LogLevel.WARN -> console.warn(message)
+        LogLevel.ERROR -> console.error(message)
+    }
+}
 ```
 ##### Why not interfaces? 
 
