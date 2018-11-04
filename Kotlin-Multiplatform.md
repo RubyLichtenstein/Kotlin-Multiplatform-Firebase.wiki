@@ -123,10 +123,16 @@ actual fun <T> T.printMe() = console.log(this)
 - Presenters.
 - Views.
 
+![arch_client](https://github.com/RubyLichtenstein/Kotlin-Multiplatform-Firebase/blob/master/diagrams/mp_arch_client.svg)
+
 ### Server Architecture.
 
 - Data Models.
 - Repositores.
 - Apis.
 
- 
+![arch_backend](https://github.com/RubyLichtenstein/Kotlin-Multiplatform-Firebase/blob/master/diagrams/mp_arch_backend.svg)
+
+### Arch all.
+
+![arch_all](https://github.com/RubyLichtenstein/Kotlin-Multiplatform-Firebase/blob/master/diagrams/mp_arch_all.svg)
