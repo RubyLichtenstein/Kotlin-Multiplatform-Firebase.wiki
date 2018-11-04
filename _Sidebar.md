@@ -12,7 +12,7 @@
     * Target Platforms
     * Testing.
 
-* Kotlin Multiplatform
+* [Kotlin Multiplatform](https://github.com/RubyLichtenstein/Kotlin-Multiplatform-Firebase/wiki/Kotlin-Multiplatform)
   * Platform-Specific Declarations - expected/actual mechanism 
   * Common module.
   * Multiplatform Architecture.
