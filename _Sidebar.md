@@ -3,8 +3,14 @@
     * Client-side JS
     * Server-side JS 
     * KotlinJS Interop.
-     * [ts2kt](https://github.com/Kotlin/ts2kt)
-     * [Dynamic Type](https://kotlinlang.org/docs/reference/dynamic-type.html)
+     * Calling JavaScript from Kotlin.
+       * Inline JavaScript.
+       * `external` modifier.     
+       * [Dynamic Type](https://kotlinlang.org/docs/reference/dynamic-type.html)
+       * [ts2kt](https://github.com/Kotlin/ts2kt)
+     * Calling Kotlin from JavaScript.
+       * Representing Kotlin types in JavaScript.
+       * @JsName annotation.
     * Testing.
 
   * Kotlin Native
@@ -15,6 +21,6 @@
 * [Kotlin Multiplatform](https://github.com/RubyLichtenstein/Kotlin-Multiplatform-Firebase/wiki/Kotlin-Multiplatform)
   * Platform-Specific Declarations - expected/actual mechanism 
   * Common module.
-  * Multiplatform Architecture.
+  * Architecture.
   * Testing.
 
