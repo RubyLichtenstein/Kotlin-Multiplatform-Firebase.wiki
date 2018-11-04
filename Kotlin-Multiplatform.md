@@ -40,13 +40,14 @@ actual fun writeLogMessage(message: String, logLevel: LogLevel) {
 ```
 ##### Why not interfaces? 
 
-- All implementatinos are known at compile time. 
-- Simpler inmplementation - no factory or DI. 
+- All implementations are known at compile time. 
+- Simpler implementation - no factory or DI. 
 - Interface dose not have contractors. 
-- Top level and extintion functions.
+- Top level and extension functions.
 
 
-#### Interface dose not have contractors
+#### Interface dose not have contractors.
+
 ```kotlin
 expect abstract class BaseRepo<T>(
     val ref: String,
@@ -95,6 +96,18 @@ actual abstract class BaseRepo<T> actual constructor(
         return parser.parse(documentSnapshot)
     }
 }
+```
+
+Top level and extension functions.
+```kotlin
+//common
+expect fun <T> T.printMe()
+
+//JVM
+actual fun <T> T.printMe() = print(this)
+
+//Js
+actual fun <T> T.printMe() = console.log(this)
 ```
 ##### Common module.
 - Cannot referance any platform spsific code.
