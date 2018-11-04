@@ -42,9 +42,60 @@ actual fun writeLogMessage(message: String, logLevel: LogLevel) {
 
 - All implementatinos are known at compile time. 
 - Simpler inmplementation - no factory or DI. 
-- Interface dose not have constractors. 
+- Interface dose not have contractors. 
 - Top level and extintion functions.
 
+
+#### Interface dose not have contractors
+```kotlin
+expect abstract class BaseRepo<T>(
+    val ref: String,
+    val parser: Parser<T>
+) {
+    suspend fun get(id: String): T
+}
+```
+
+Android Actual
+
+```kotlin
+import com.google.firebase.firestore.FirebaseFirestore
+
+actual abstract class BaseRepo<T> actual constructor(
+    val ref: String,
+    val parser: Parser<T>
+) {
+    val collection = FirebaseFirestore.getInstance().collection(ref)
+
+    actual suspend fun get(id: String): T {
+        val documentSnapshot = collection
+            .document(id)
+            .get()
+            .await()
+
+        return parser.parse(documentSnapshot)
+    }
+}
+```
+
+Js Actual
+
+```kotlin
+import kotlinx.coroutines.await
+import rubylich.ktmp.functions.ts2kt_firebase_admin.Firestore
+
+actual abstract class BaseRepo<T> actual constructor(
+    val ref: String,
+    val parser: Parser<T>
+) {
+    val collection = Firestore().collection(ref)
+
+    actual suspend fun get(id: String): T {
+        val documentSnapshot = collection.doc(id).get().await()
+        return parser.parse(documentSnapshot)
+    }
+}
+```
 ##### Common module.
 - Cannot referance any platform spsific code.
 - Can only have kotlin code. 
