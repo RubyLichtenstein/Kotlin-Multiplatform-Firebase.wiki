@@ -10,6 +10,18 @@ Overall, multiplatform is not about compiling all code for all platforms. This m
 
 #### Platform-Specific Declarations - expected/actual mechanism 
 
+##### Example 
+```kotlin
+enum class LogLevel {
+    DEBUG, WARN, ERROR
+}
+
+internal expect fun writeLogMessage(message: String, logLevel: LogLevel)
+
+fun logDebug(message: String) = writeLogMessage(message, LogLevel.DEBUG)
+fun logWarn(message: String) = writeLogMessage(message, LogLevel.WARN)
+fun logError(message: String) = writeLogMessage(message, LogLevel.ERROR)
+```
 ##### Why not interfaces? 
 
 - All implementatinos are known at compile time. 
